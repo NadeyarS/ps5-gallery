@@ -84,63 +84,59 @@
     <p>جهێ نەدیار — دهۆک | پەیوەندی: 07504314239</p>
   </header>
 
-  <main class="gallery">
-    <div class="game-card">
-      <img src="covers/007 First Light.png" alt="007 First Light" loading="lazy" />
-      <div class="game-info">
-        <div class="game-title">007 First Light</div>
-        <span class="game-tag">PS5</span>
-      </div>
-    </div>
+  <main class="gallery" id="gallery"></main>
 
-    <div class="game-card">
-      <img src="covers/Assassin's Creed™ Black Flag.png" alt="Assassin's Creed Black Flag" loading="lazy" />
-      <div class="game-info">
-        <div class="game-title">AC Black Flag</div>
-        <span class="game-tag">PS5</span>
-      </div>
-    </div>
+  <script>
+    const BASE_PATH = "covers/";
+    const games = [
+      ["007 First Light.png", "007 First Light"],
+      ["Assassin's Creed™ Black Flag.png", "AC Black Flag"],
+      ["Avatar_ Frontiers of Pandora™.png", "Avatar: Frontiers of Pandora"],
+      ["Battlefield™.png", "Battlefield"],
+      ["Call of Duty®.png", "Call of Duty"],
+      ["Clair Obscur.png", "Clair Obscur"],
+      ["Cronos_ The New Dawn.png", "Cronos: The New Dawn"],
+      ["Dynasty Warriors Origins.jfif", "Dynasty Warriors Origins"],
+      ["EA SPORTS™ UFC® 6.png", "EA SPORTS UFC 6"],
+      ["Ghost of Yōtei.png", "Ghost of Yōtei"],
+      ["Grand Theft Auto IV .png", "Grand Theft Auto IV"],
+      ["Halo_ Campaign Evolved.png", "Halo: Campaign Evolved"],
+      ["It Takes Two.png", "It Takes Two"],
+      ["Mortal Kombat™ 1.png", "Mortal Kombat 1"],
+      ["Phantom Blade Zero.png", "Phantom Blade Zero"],
+      ["Quantum Break.png", "Quantum Break"],
+      ["RESIDENT EVIL 2.png", "Resident Evil 2"],
+      ["Resident Evil 4.png", "Resident Evil 4"],
+      ["Tekken 8.jpg", "Tekken 8"],
+      ["The Last of Us™ Part I.png", "The Last of Us Part I"],
+      ["WWE 2K26.png", "WWE 2K26"],
+      ["Zelda Ocarina Of Time .png", "Zelda Ocarina Of Time"],
+      ["fc26.jpg", "EA Sports FC 26"],
+      ["q.png", "The Witcher 3"]
+    ];
 
-    <div class="game-card">
-      <img src="covers/Avatar_ Frontiers of Pandora™.png" alt="Avatar: Frontiers of Pandora" loading="lazy" />
-      <div class="game-info">
-        <div class="game-title">Avatar: Frontiers of Pandora</div>
-        <span class="game-tag">PS5</span>
-      </div>
-    </div>
+    const gallery = document.getElementById("gallery");
+    games.forEach(([file, title]) => {
+      const card = document.createElement("div");
+      card.className = "game-card";
 
-    <div class="game-card">
-      <img src="covers/Battlefield™.png" alt="Battlefield" loading="lazy" />
-      <div class="game-info">
-        <div class="game-title">Battlefield</div>
-        <span class="game-tag">PS5</span>
-      </div>
-    </div>
+      const img = document.createElement("img");
+      img.src = BASE_PATH + encodeURIComponent(file);
+      img.alt = title;
+      img.loading = "lazy";
+      img.onerror = () => {
+        img.style.border = "2px solid #ef4444";
+        img.title = "404: " + img.src;
+      };
 
-    <div class="game-card">
-      <img src="covers/Call of Duty®.png" alt="Call of Duty" loading="lazy" />
-      <div class="game-info">
-        <div class="game-title">Call of Duty</div>
-        <span class="game-tag">PS5</span>
-      </div>
-    </div>
+      const info = document.createElement("div");
+      info.className = "game-info";
+      info.innerHTML = `<div class="game-title">${title}</div><span class="game-tag">PS5</span>`;
 
-    <div class="game-card">
-      <img src="covers/Clair Obscur.png" alt="Clair Obscur" loading="lazy" />
-      <div class="game-info">
-        <div class="game-title">Clair Obscur</div>
-        <span class="game-tag">PS5</span>
-      </div>
-    </div>
+      card.append(img, info);
+      gallery.appendChild(card);
+    });
+  </script>
 
-    <div class="game-card">
-      <img src="covers/Cronos_ The New Dawn.png" alt="Cronos: The New Dawn" loading="lazy" />
-      <div class="game-info">
-        <div class="game-title">Cronos: The New Dawn</div>
-        <span class="game-tag">PS5</span>
-      </div>
-    </div>
-
-    <div class="game-card">
-      <img src="covers/Dynasty Warriors Origins.jfif" alt="Dynasty Warriors Origins" loading="lazy" />
-      <div class="
+</body>
+</html>
