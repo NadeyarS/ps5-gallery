@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>یاریێن PS5 — جهێ نەدیار</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0b0e14;
+      color: #f3f4f6;
+      margin: 0;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      padding: 24px 10px;
+      margin-bottom: 30px;
+      border-bottom: 2px solid #1e2533;
+    }
+    header h1 {
+      margin: 0 0 8px 0;
+      font-size: 28px;
+      color: #3b82f6;
+    }
+    header p {
+      margin: 0;
+      font-size: 15px;
+      color: #9ca3af;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .game-card {
+      background: #151a24;
+      border: 1px solid #232b3c;
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .game-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+      border-color: #3b82f6;
+    }
+    .game-card img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      display: block;
+      background: #0e121a;
+    }
+    .game-info {
+      padding: 12px;
+      text-align: center;
+    }
+    .game-title {
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .game-tag {
+      font-size: 12px;
+      color: #3b82f6;
+      background: rgba(59, 130, 246, 0.1);
+      padding: 2px 8px;
+      border-radius: 12px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>لیستا وێنەیێن یاریێن PS5</h1>
+    <p>جهێ نەدیار — دهۆک | پەیوەندی: 07504314239</p>
+  </header>
+
+  <main class="gallery">
+    <!-- یاری ١ -->
+    <div class="game-card">
+      <img src="covers/fc26.jpg" alt="EA Sports FC 26" loading="lazy" />
+      <div class="game-info">
+        <div class="game-title">EA Sports FC 26</div>
+        <span class="game-tag">PS5</span>
+      </div>
+    </div>
+
+    <!-- یاری ٢ -->
+    <div class="game-card">
+      <img src="covers/spiderman2.jpg" alt="Marvel's Spider-Man 2" loading="lazy" />
+      <div class="game-info">
+        <div class="game-title">Spider-Man 2</div>
+        <span class="game-tag">PS5</span>
+      </div>
+    </div>
+
+    <!-- یاری ٣ -->
+    <div class="game-card">
+      <img src="covers/gta5.jpg" alt="GTA V" loading="lazy" />
+      <div class="game-info">
+        <div class="game-title">GTA V</div>
+        <span class="game-tag">PS5</span>
+      </div>
+    </div>
+
+    <!-- یاری ٤ -->
+    <div class="game-card">
+      <img src="covers/godofwar.jpg" alt="God of War Ragnarok" loading="lazy" />
+      <div class="game-info">
+        <div class="game-title">God of War Ragnarök</div>
+        <span class="game-tag">PS5</span>
+      </div>
+    </div>
+
+    <!-- هەر یاریەکا نوو دڤێت زێدە کەی، تەنێ کۆپیا ڤان ٤ دێران بکە ل خوارێ -->
+  </main>
+
+</body>
+</html>
